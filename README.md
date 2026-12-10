@@ -78,7 +78,7 @@ best/worst-selling pizzas to generate meaningful business insights.
 
 ## 📷 Dashboard Screenshots
 **Pizza Sales Overview**
-Dashboard 1.jpeg
+![Pizza Sales Overview](Dashboard%201.jpeg)
 
 **Best & Worst Sellers**
 Dashboard 2.jpeg
