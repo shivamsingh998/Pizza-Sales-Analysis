@@ -81,7 +81,7 @@ best/worst-selling pizzas to generate meaningful business insights.
 ![Pizza Sales Overview](Dashboard%201.jpeg)
 
 **Best & Worst Sellers**
-Dashboard 2.jpeg
+![Best & Worst Sellers](Dashboard%202.jpeg)
 
 ## 🚀 Conclusion
 This project provided practical experience in SQL-based data analysis and Power BI dashboard development.
